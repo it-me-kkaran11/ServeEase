@@ -2,6 +2,9 @@
 
 ServeEase is a responsive, role-based frontend prototype for an on-demand home and personal services platform. It includes realistic Indian Rupee pricing and mock data for customers, service providers, and platform administrators.
 
+<img width="991" height="546" alt="image" src="https://github.com/user-attachments/assets/7cf1cce3-0ed2-47ea-b449-4f58fac8b29e" />
+
+
 ## Features
 
 ### Customer
