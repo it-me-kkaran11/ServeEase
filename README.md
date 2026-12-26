@@ -28,6 +28,16 @@ ServeEase is a responsive, role-based frontend prototype for an on-demand home a
 - Approve or reject provider applications.
 - Search platform users and suspend or restore accounts.
 
+## Applications
+
+ServeEase demonstrates the following product workflows:
+
+- **Residential service marketplace:** customers discover, compare, and book local home-service professionals.
+- **Provider operations:** professionals manage availability, job requests, active work, and completion.
+- **Platform operations:** administrators monitor bookings, revenue, provider verification, and user activity.
+- **Role prototyping:** the application previews every experience without authentication or backend setup.
+- **Responsive demonstration:** the same product is usable on phones, tablets, and desktops.
+
 ## Cross-Role Experience
 
 Use the persistent role switcher in the top bar to move between Customer, Service Provider, and Admin views without a login.
@@ -41,6 +51,18 @@ Shared mock state is stored in browser `localStorage`, so customer bookings appe
 - Tailwind CSS 3
 - Lucide React icons
 - Browser `localStorage`
+
+Additional implementation tools:
+
+- PostCSS and Autoprefixer for CSS processing.
+- Unsplash-hosted visual content for realistic service and hero imagery.
+- CSS media queries for mobile, tablet, and desktop layouts.
+- INR formatting with the Indian `en-IN` locale.
+
+## Documentation
+
+- [Architecture](docs/architecture.md) - application structure, state flow, component responsibilities, and deployment model.
+- [Project roadmap](docs/architecture.md#roadmap) - current implementation and planned backend/product phases.
 
 ## Project Structure
 
@@ -59,6 +81,8 @@ src/
   App.jsx
   index.css
   main.jsx
+docs/
+  architecture.md
 ```
 
 ## Getting Started
